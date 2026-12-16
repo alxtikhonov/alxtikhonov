@@ -28,6 +28,21 @@ Example code for handling high transaction rates in a billing system.
 ### [fuzzy-parakeet](https://github.com/alxtikhonov/fuzzy-parakeet)
 Deployment risk analysis for modern DevOps teams: validates Terraform, Helm charts and Kubernetes manifests, applies policy checks and generates PR-ready security and reliability reports.
 
+## Open-source contributions
+
+Selected upstream projects and forks:
+
+- **[NanoCell CSV](https://github.com/alxtikhonov/nanocell-csv)** — browser-based CSV viewer and editor; [upstream](https://github.com/CedricBonjour/nanocell-csv) · [live app](https://www.nanocell-csv.com/app/?sample=base-sample.csv)
+- **[Loophalt](https://github.com/alxtikhonov/loophalt)** — static security scanner; [upstream](https://github.com/loophalt/loophalt) · [website](https://frinjo.me/loophole)
+- **[DeepGym](https://github.com/alxtikhonov/deepgym)** — evaluation environments with verifiable rewards and trace capture; [upstream](https://github.com/DeepGym/deepgym) · [website](https://deepgym.io)
+- **[OfinTech Desk](https://github.com/alxtikhonov/ofinTech-Desk)** — finance workflow desk for ledgers, documents and reports; [upstream](https://github.com/OfinTech/ofinTech-Desk) · [website](https://ofintech.ai/)
+- **[esphome-intercom](https://github.com/alxtikhonov/esphome-intercom)** — VoIP stack for Home Assistant and ESPHome; [upstream](https://github.com/n-IA-hane/esphome-intercom)
+- **[causal-ts](https://github.com/alxtikhonov/causal-ts)** — causal discovery for multivariate time series; [upstream](https://github.com/bloomberg/causal-ts)
+- **[python-nameparser](https://github.com/alxtikhonov/python-nameparser)** — human-name parser for Python; [upstream](https://github.com/derek73/python-nameparser)
+- **[ari](https://github.com/alxtikhonov/ari)** — Go library for the Asterisk REST Interface; [upstream](https://github.com/CyCoreSystems/ari)
+- **[sipgo](https://github.com/alxtikhonov/sipgo)** — Go SIP stack for fast SIP services; [upstream](https://github.com/emiago/sipgo)
+- **[bedrock-core](https://github.com/alxtikhonov/bedrock-core)** — upstream: [chandraphp/bedrock-core](https://github.com/chandraphp/bedrock-core)
+
 ## Focus areas
 
 Distributed systems · performance engineering · Go · Python · VoIP/SIP · billing and rating · load testing · developer tooling · bathymetric and survey data
