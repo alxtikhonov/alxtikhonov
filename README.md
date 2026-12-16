@@ -14,7 +14,7 @@ From telecom billing and financial transaction processing to blockchain infrastr
 
 I’ve scaled an engineering organization from 6 to 60 people, and I still write code, investigate performance bottlenecks and build engineering tools.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-0b1b2b?style=for-the-badge&logo=googlechrome&logoColor=38bdf8)](https://alxtikhonov.github.io/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0b1b2b?style=for-the-badge&logo=googlechrome&logoColor=38bdf8)](https://alxtikhonov.github.io/portfolio.html)
 [![Download CV](https://img.shields.io/badge/Download_CV-PDF-0b1b2b?style=for-the-badge&logo=adobeacrobatreader&logoColor=38bdf8)](https://alxtikhonov.github.io/assets/Al-Tikhonou-Resume.pdf)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Al_Tikhonou-0b1b2b?style=for-the-badge&logo=linkedin&logoColor=38bdf8)](https://www.linkedin.com/in/alasdair-thichonov/)
 [![Live Demo](https://img.shields.io/badge/Live_Demo-River_Survey_Replay-38bdf8?style=for-the-badge&logo=googlechrome&logoColor=07111c&labelColor=0b1b2b)](https://alxtikhonov.github.io/river-survey-replay/)
