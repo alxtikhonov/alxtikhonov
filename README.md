@@ -122,6 +122,8 @@ Selected contributions to external open-source projects. I work on code I use in
 
 Recent public activity (December 2026): **64 commits across 15 repositories** and **24 pull requests across 9 repositories**.
 
+Auto-updated contribution chain (external repos with accepted PRs): [alxtikhonov.github.io/open-source.html](https://alxtikhonov.github.io/open-source.html).
+
 | Project | Contribution | Status |
 |---|---|---|
 | [loophalt/loophalt](https://github.com/loophalt/loophalt) | [feat(JWT001): port to Ruby — JWT.decode with a nil key or verify=false](https://github.com/loophalt/loophalt/pull/1122) | Merged |
