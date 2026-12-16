@@ -19,6 +19,8 @@ I’ve scaled an engineering organization from 6 to 60 people, and I still write
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Al_Tikhonou-0b1b2b?style=for-the-badge&logo=linkedin&logoColor=38bdf8)](https://www.linkedin.com/in/alasdair-thichonov/)
 [![Live Demo](https://img.shields.io/badge/Live_Demo-River_Survey_Replay-38bdf8?style=for-the-badge&logo=googlechrome&logoColor=07111c&labelColor=0b1b2b)](https://alxtikhonov.github.io/river-survey-replay/)
 
+Writing on [Medium](https://medium.com/@alasdair.thichonov).
+
 ## Engineering by Numbers
 
 | Result | Measurement conditions | Source |
@@ -114,36 +116,6 @@ Go example of a billing transaction path with API, workers, Redis and PostgreSQL
 - **River Survey Replay:** [launch the interactive replay](https://alxtikhonov.github.io/river-survey-replay/) — synthetic and real cruise data, 3D bathymetry, overlap QA, GeoTIFF and survey reports.
 - **Engineering portfolio site:** [alxtikhonov.github.io](https://alxtikhonov.github.io/) — case studies, architecture diagrams, benchmarks, articles and downloadable résumé.
 
-## Technical Expertise
-
-| Domain | Technologies & Expertise |
-|---|---|
-| Languages | Go, Python, C++, SQL |
-| Architecture | Distributed Systems, Microservices, Event-Driven Architecture |
-| Performance | Load Testing, Profiling, Capacity Planning, Bottleneck Analysis |
-| Databases | PostgreSQL, MongoDB, DuckDB |
-| Infrastructure | AWS, Kubernetes, Docker, Terraform |
-| Data Engineering | Apache Kafka, Stream Processing, ETL |
-| Telecommunications | SIP, VoIP, CDR, Rating, Billing, Reconciliation |
-| Blockchain | Web3, RPC, Smart Contracts, Performance Testing |
-| Geospatial | GIS, GNSS, GPS, GLONASS, Raster & Vector Processing |
-| Hydrography | Multibeam Sonar, Bathymetry, Survey QA/QC |
-| GIS Software | ArcGIS, QGIS, MapInfo |
-| Leadership | Engineering Management, Technical Strategy, Team Scaling |
-
-## Engineering Leadership
-
-My experience extends from hands-on software development to leading multidisciplinary engineering organizations.
-
-- Engineering team development and scaling
-- Software architecture and technical strategy
-- Performance engineering and quality assurance
-- Infrastructure and operational efficiency
-- Technical mentoring and engineering processes
-- Translating business requirements into engineering decisions
-
-**Verified example:** scaled an engineering group from 6 to 60 people, combining team growth with hands-on architecture and delivery.
-
 ## Open Source Contributions
 
 Selected contributions to external open-source projects. I work on code I use in production and through independent review.
@@ -183,6 +155,36 @@ Selected upstream projects and libraries I use and contribute to:
 - [sipgo](https://github.com/alxtikhonov/sipgo) — Go SIP stack; [upstream](https://github.com/emiago/sipgo)
 - [bedrock-core](https://github.com/alxtikhonov/bedrock-core) — upstream: [chandraphp/bedrock-core](https://github.com/chandraphp/bedrock-core)
 
+## Technical Expertise
+
+| Domain | Technologies & Expertise |
+|---|---|
+| Languages | Go, Python, C++, SQL |
+| Architecture | Distributed Systems, Microservices, Event-Driven Architecture |
+| Performance | Load Testing, Profiling, Capacity Planning, Bottleneck Analysis |
+| Databases | PostgreSQL, MongoDB, DuckDB |
+| Infrastructure | AWS, Kubernetes, Docker, Terraform |
+| Data Engineering | Apache Kafka, Stream Processing, ETL |
+| Telecommunications | SIP, VoIP, CDR, Rating, Billing, Reconciliation |
+| Blockchain | Web3, RPC, Smart Contracts, Performance Testing |
+| Geospatial | GIS, GNSS, GPS, GLONASS, Raster & Vector Processing |
+| Hydrography | Multibeam Sonar, Bathymetry, Survey QA/QC |
+| GIS Software | ArcGIS, QGIS, MapInfo |
+| Leadership | Engineering Management, Technical Strategy, Team Scaling |
+
+## Engineering Leadership
+
+My experience extends from hands-on software development to leading multidisciplinary engineering organizations.
+
+- Engineering team development and scaling
+- Software architecture and technical strategy
+- Performance engineering and quality assurance
+- Infrastructure and operational efficiency
+- Technical mentoring and engineering processes
+- Translating business requirements into engineering decisions
+
+**Verified example:** scaled an engineering group from 6 to 60 people, combining team growth with hands-on architecture and delivery.
+
 ## Industry Experience
 
 Fintech · Telecommunications · Web3 / blockchain infrastructure · Geospatial and hydrographic data processing · High-volume billing and rating · Real-time SIP/VoIP platforms · Performance engineering and developer tooling.
@@ -195,3 +197,4 @@ Fintech · Telecommunications · Web3 / blockchain infrastructure · Geospatial 
 - LinkedIn: [Al Tikhonou](https://www.linkedin.com/in/alasdair-thichonov/)
 - Email: [alasdair.thichonov@outlook.com](mailto:alasdair.thichonov@outlook.com)
 - Portfolio: [alxtikhonov.github.io](https://alxtikhonov.github.io/)
+- Medium: [@alasdair.thichonov](https://medium.com/@alasdair.thichonov)
