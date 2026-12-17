@@ -130,7 +130,7 @@ I published three open-source packages on npm under [Oskerine](https://github.co
 
 Selected contributions to external open-source projects. I work on code I use in production and through independent review.
 
-Recent public activity (December 2026): **64 commits across 15 repositories** and **24 pull requests across 9 repositories**.
+Recent public activity (December 2026): **126 commits across 20 repositories** and **29 pull requests across 10 repositories**.
 
 Auto-updated contribution chain (external repos with accepted PRs): [alxtikhonov.github.io/open-source.html](https://alxtikhonov.github.io/open-source.html).
 
