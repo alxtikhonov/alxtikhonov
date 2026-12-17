@@ -116,6 +116,16 @@ Go example of a billing transaction path with API, workers, Redis and PostgreSQL
 - **River Survey Replay:** [launch the interactive replay](https://alxtikhonov.github.io/river-survey-replay/) — synthetic and real cruise data, 3D bathymetry, overlap QA, GeoTIFF and survey reports.
 - **Engineering portfolio site:** [alxtikhonov.github.io](https://alxtikhonov.github.io/) — case studies, architecture diagrams, benchmarks, articles and downloadable résumé.
 
+## QA automation for n8n
+
+I published three open-source packages on npm under [Oskerine](https://github.com/oskerine). Each works independently in an n8n workflow.
+
+| Package | What you can test or automate | Release |
+| --- | --- | --- |
+| [QA Toolkit](https://github.com/oskerine/n8n-nodes-qa-toolkit) | Validate JSON Schema, compare responses by record ID and check latency. | [![npm version](https://img.shields.io/npm/v/n8n-nodes-qa-toolkit.svg)](https://www.npmjs.com/package/n8n-nodes-qa-toolkit) |
+| [Mailosaur](https://github.com/oskerine/n8n-nodes-mailosaur) | Test sign-up links, password resets and SMS codes in a test inbox. | [![npm version](https://img.shields.io/npm/v/n8n-nodes-mailosaur.svg)](https://www.npmjs.com/package/n8n-nodes-mailosaur) |
+| [TestRail](https://github.com/oskerine/n8n-nodes-testrail) | Create runs from CI and submit test results in bulk. | [![npm version](https://img.shields.io/npm/v/n8n-nodes-testrail.svg)](https://www.npmjs.com/package/n8n-nodes-testrail) |
+
 ## Open Source Contributions
 
 Selected contributions to external open-source projects. I work on code I use in production and through independent review.
