@@ -122,9 +122,19 @@ I published three open-source packages on npm under [Oskerine](https://github.co
 
 | Package | What you can test or automate | Release |
 | --- | --- | --- |
-| [QA Toolkit](https://github.com/oskerine/n8n-nodes-qa-toolkit) | Validate JSON Schema, compare responses by record ID and check latency. | [![npm version](https://img.shields.io/npm/v/n8n-nodes-qa-toolkit.svg)](https://www.npmjs.com/package/n8n-nodes-qa-toolkit) |
+| [QA Toolkit](https://github.com/oskerine/n8n-nodes-qa-toolkit) | Assert status, latency, JSON paths, JSON Schema and text with regex; compare responses, check SLA and generate seeded test data. | [![npm version](https://img.shields.io/npm/v/n8n-nodes-qa-toolkit.svg)](https://www.npmjs.com/package/n8n-nodes-qa-toolkit) |
 | [Mailosaur](https://github.com/oskerine/n8n-nodes-mailosaur) | Test sign-up links, password resets and SMS codes in a test inbox. | [![npm version](https://img.shields.io/npm/v/n8n-nodes-mailosaur.svg)](https://www.npmjs.com/package/n8n-nodes-mailosaur) |
 | [TestRail](https://github.com/oskerine/n8n-nodes-testrail) | Create runs from CI and submit test results in bulk. | [![npm version](https://img.shields.io/npm/v/n8n-nodes-testrail.svg)](https://www.npmjs.com/package/n8n-nodes-testrail) |
+
+## SLA and API test gates for Python
+
+Under the same Oskerine organization I publish Python packages that bring SLA checks into CI and pytest:
+
+| Package | What it does | Release |
+| --- | --- | --- |
+| [api-sla-gate](https://github.com/oskerine/api-sla-gate) | Declare HTTP probes and SLA budgets in YAML; run them as a CLI or GitHub Action with assertions, warm-up probes and JSON/Markdown reports. | [![PyPI version](https://img.shields.io/pypi/v/api-sla-gate.svg)](https://pypi.org/project/api-sla-gate/) |
+| [pytest-sla](https://github.com/oskerine/pytest-sla) | `@pytest.mark.sla` latency, availability and error-rate budgets for pytest, with nearest-rank percentiles, reports and warm-up samples excluded from statistics. | [![PyPI version](https://img.shields.io/pypi/v/pytest-sla.svg)](https://pypi.org/project/pytest-sla/) |
+| [pytest-mailosaur](https://github.com/oskerine/pytest-mailosaur) | pytest fixtures for Mailosaur email and SMS tests: unique addresses, waiting, code and link extraction, TOTP, attachment downloads and cleanup. | [![PyPI version](https://img.shields.io/pypi/v/pytest-mailosaur.svg)](https://pypi.org/project/pytest-mailosaur/) |
 
 ## Open Source Contributions
 
